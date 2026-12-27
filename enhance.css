@@ -1,0 +1,14 @@
+
+/* Khalta World-Class layer */
+.kx{margin:10px 14px;background:#fffdf7;border:1px solid #eadfc6;border-radius:22px;padding:14px;box-shadow:0 10px 30px rgba(14,59,46,.08);font-family:inherit}
+.kx h2{margin:0 0 4px;font-size:20px;color:#0E3B2E}.kx p{margin:0 0 10px;color:#6b6252;font-size:13px}
+.kx-row{display:flex;gap:8px;flex-wrap:wrap}.kx input,.kx select{flex:1;min-width:150px;padding:12px;border:1px solid #ddd2b8;border-radius:14px;background:#fff;font:inherit}
+.kx-chip{border:1px solid #d8c9a3;background:#EFE1C4;border-radius:999px;padding:8px 12px;cursor:pointer;font:inherit}.kx-chip.on{background:#0E3B2E;color:#fff}
+.kx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.kx-card{background:#fff;border:1px solid #eee3cb;border-radius:18px;overflow:hidden}.kx-card img{width:100%;height:110px;object-fit:cover;display:block}
+.kx-card div{padding:10px}.kx-card b{display:block;color:#0E3B2E}.kx-card small{color:#776d5b}.kx-price{font-weight:800;color:#B84512}
+.kx-btn{display:inline-block;margin-top:8px;background:#0E3B2E;color:#fff!important;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:13px}
+.kx-premium{margin:14px;background:linear-gradient(180deg,#fffdf7,#EFE1C4);border:1px solid #e2d2ab;border-radius:24px;padding:16px}
+.kx-premium h3{margin:0 0 8px;color:#0E3B2E}.kx-table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+.kx-table td,.kx-table th{padding:9px;border-bottom:1px solid #f0e6cf;text-align:right;font-size:13px}
+.kx-note{font-size:12px;color:#776d5b;margin-top:8px}.kx-badge{display:inline-block;background:#0E3B2E;color:#fff;border-radius:999px;padding:3px 9px;font-size:12px}

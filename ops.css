@@ -1,0 +1,4 @@
+
+.ops{margin:10px 14px;background:#fffdf7;border:1px solid #eadfc6;border-radius:22px;padding:14px}.ops h2{margin:0;color:#0E3B2E}.ops p{color:#6b6252;font-size:13px}
+.ops-row{display:flex;gap:8px;flex-wrap:wrap}.ops button{padding:10px 13px;border-radius:999px;border:1px solid #d8c9a3;background:#EFE1C4;font:inherit;cursor:pointer}.ops button.on{background:#0E3B2E;color:#fff}
+.lowbadge{display:inline-block;background:#B84512;color:#fff;border-radius:999px;padding:3px 9px;font-size:12px;margin:4px}

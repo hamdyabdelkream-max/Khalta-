@@ -1,0 +1,6 @@
+
+.mgr{margin:14px;background:#0E3B2E;color:#fff;border-radius:24px;padding:16px}.mgr h2{margin:0}.mgr p{color:#d9e8df;font-size:13px}
+.mgr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:12px 0}.mgr-card{background:#fff;color:#0E3B2E;border-radius:16px;padding:12px}.mgr-card b{font-size:24px;display:block}
+.mgr input,.mgr select,.mgr textarea{padding:11px;border-radius:12px;border:1px solid #cbd8cf;font:inherit;width:100%;box-sizing:border-box;margin:4px 0}
+.mgr button{background:#E85D1F;color:#fff;border:0;border-radius:999px;padding:10px 14px;font:inherit;cursor:pointer;margin:4px}
+.mgr .ghost{background:#EFE1C4;color:#0E3B2E}.mgr table{width:100%;background:#fff;color:#222;border-radius:14px;border-collapse:collapse;overflow:hidden}.mgr td,.mgr th{padding:8px;border-bottom:1px solid #eee;text-align:right;font-size:13px}

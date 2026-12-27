@@ -1,0 +1,6 @@
+.tourBtn{position:fixed;bottom:84px;inset-inline-start:14px;z-index:9998;background:#B84512;color:#fff;border:0;border-radius:999px;padding:12px 16px;font:inherit;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer}
+.tour{position:fixed;inset:0;z-index:9999;background:rgba(8,37,28,.72);display:none;align-items:center;justify-content:center;padding:16px}.tour.open{display:flex}
+.tour-card{background:#EFE1C4;color:#0E3B2E;width:min(560px,100%);border-radius:28px;padding:24px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.tour-icon{font-size:64px;line-height:1}.tour-card h2{margin:12px 0 6px}.tour-card p{color:#554c3d;min-height:48px}
+.tour-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tour-row button{padding:11px 16px;border-radius:999px;border:1px solid #d8c9a3;background:#fffdf7;font:inherit;cursor:pointer}.tour-row button.main{background:#0E3B2E;color:#fff}
+.dots{display:flex;gap:6px;justify-content:center;margin:16px 0;flex-wrap:wrap}.dots i{width:9px;height:9px;border-radius:50%;background:#cbbd97}.dots i.on{background:#B84512;width:24px;border-radius:999px}

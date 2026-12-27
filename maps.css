@@ -1,0 +1,4 @@
+
+.mapx{margin:10px 14px;background:#fffdf7;border:1px solid #eadfc6;border-radius:22px;padding:14px}.mapx h2{margin:0;color:#0E3B2E}.mapx p{color:#6b6252;font-size:13px}
+.mapx-row{display:flex;gap:8px;flex-wrap:wrap}.mapx button,.mapx select{padding:11px 14px;border-radius:999px;border:1px solid #d8c9a3;background:#EFE1C4;font:inherit;cursor:pointer}.mapx button.on{background:#0E3B2E;color:#fff}
+#kmap{height:340px;border-radius:18px;overflow:hidden;margin:12px 0;background:#e8e2d2}.poi{background:#fff;border:1px solid #eee3cb;border-radius:16px;padding:10px;margin:8px 0}.poi a{color:#B84512;font-weight:800}

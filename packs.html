@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مولّد باكات خلطة</title>
+<style>
+@font-face{font-family:'Lalezar';src:url('assets/fonts/lalezar-arabic.woff2') format('woff2');font-weight:400;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFF;}
+@font-face{font-family:'Lalezar';src:url('assets/fonts/lalezar-latin.woff2') format('woff2');font-weight:400;unicode-range:U+0000-00FF,U+2000-206F;}
+@font-face{font-family:'Tajawal';src:url('assets/fonts/tajawal-400-arabic.woff2') format('woff2');font-weight:400;}
+@font-face{font-family:'Tajawal';src:url('assets/fonts/tajawal-700-arabic.woff2') format('woff2');font-weight:700;}
+@font-face{font-family:'Tajawal';src:url('assets/fonts/tajawal-800-arabic.woff2') format('woff2');font-weight:800;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#F6EDDA}
+.tile{width:720px;height:576px;position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 50% 8%, #FDF6E7 0%, #F6EDDA 46%, #EFE0C4 100%);
+  display:grid;place-items:center}
+.tile::after{content:'';position:absolute;left:50%;bottom:38px;transform:translateX(-50%);
+  width:360px;height:44px;border-radius:50%;
+  background:radial-gradient(closest-side, rgba(11,20,16,.28), rgba(11,20,16,0));filter:blur(2px)}
+.pack{position:relative;width:392px;height:452px;border-radius:30px;
+  background:linear-gradient(168deg,#1B211E 0%,#0D1210 42%,#080B09 100%);
+  box-shadow:0 26px 46px -18px rgba(8,20,15,.55), 0 2px 0 rgba(255,255,255,.06) inset;
+  overflow:hidden;display:flex;flex-direction:column}
+.rim{height:16px;background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,.03));
+  border-bottom:1px solid rgba(0,0,0,.45)}
+.gloss{position:absolute;inset:0 0 46% 0;
+  background:linear-gradient(115deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.02) 38%,rgba(255,255,255,0) 62%);
+  pointer-events:none}
+.label{position:relative;margin:14px 20px 0;border-radius:20px;background:#060807;
+  border:1px solid rgba(255,255,255,.07);
+  padding:20px 18px 18px;text-align:center;flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px}
+.brand{font-family:'Lalezar';font-size:56px;line-height:.9;color:#5FBF7C;letter-spacing:0}
+.brand small{display:block;font-family:'Tajawal';font-weight:700;font-size:12px;letter-spacing:5px;
+  color:#C9A227;margin-top:6px}
+.rule{width:74px;height:2px;background:linear-gradient(90deg,transparent,#C9A227,transparent);margin:6px 0 4px}
+.name{font-family:'Lalezar';color:#F7EFDE;line-height:1.06;font-size:50px;max-width:100%;
+  text-shadow:0 1px 0 rgba(0,0,0,.4);flex:1 1 auto;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px 0}
+.name.s2{font-size:42px}
+.name.s3{font-size:34px}
+.cuisine{font-family:'Tajawal';font-weight:700;font-size:19px;color:#9FBFAC;letter-spacing:.5px;margin-top:2px}
+.band{height:74px;display:grid;place-items:center;margin-top:0}
+.band span{font-family:'Tajawal';font-weight:800;font-size:32px;color:#FFF9EC;letter-spacing:1px;
+  text-shadow:0 1px 0 rgba(0,0,0,.28)}
+.foot{height:52px;display:grid;place-items:center;font-family:'Tajawal';font-weight:700;font-size:13px;
+  letter-spacing:6px;color:rgba(246,237,218,.42)}
+</style>
+</head>
+<body>
+<div id="host"></div>
+<script src="packlist.js"></script>
+<script>
+function tile(p){
+  var n=p.name, cls=n.length>18?'s3':(n.length>12?'s2':'');
+  var brand = 'خلطة';
+  return '<div class="tile" data-id="'+p.id+'">'+
+    '<div class="pack">'+
+      '<div class="rim"></div>'+
+      '<div class="gloss"></div>'+
+      '<div class="label">'+
+        '<div class="brand">'+brand+'<small>KHALTA</small></div>'+
+        '<div class="rule"></div>'+
+        '<div class="name '+cls+'">'+n+'</div>'+
+        '<div class="cuisine">'+p.cuisine+'</div>'+
+      '</div>'+
+      '<div class="band" style="background:'+p.accent+'"><span>'+p.weight+'</span></div>'+
+      '<div class="foot">خلطة</div>'+
+    '</div>'+
+  '</div>';
+}
+var host=document.getElementById('host');
+host.innerHTML=window.PACKS.map(tile).join('');
+window.__READY=window.PACKS.length;
+window.__render=function(i){
+  host.innerHTML=tile(window.PACKS[i]);
+  window.scrollTo(0,0);
+  return window.PACKS[i].id;
+};
+</script>
+</body>
+</html>
