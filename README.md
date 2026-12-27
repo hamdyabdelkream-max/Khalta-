@@ -42,3 +42,4 @@
 - مفيش سيرفر ولا قاعدة بيانات مركزية: كل بيانات الجهاز (سلة، طلبات، تعديلات) محفوظة في متصفحه.
 - مفيش دفع أونلاين ولا بوابة دفع.
 - مفاتيح النشر والاستضافة مش موجودة في أي ملف هنا.
+- for(const k in window.KHALTA_IMAGES){window.KHALTA_IMAGES[k]=window.KHALTA_IMAGES[k].map(p=>p.startsWith('http')?p:'https://khalta.surge.sh/'+p)}
